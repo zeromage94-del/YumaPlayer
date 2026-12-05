@@ -1,8 +1,8 @@
 [versions]
-# Core
-kotlin = "2.0.20"
-kotlinMetadata = "2.0.0"
-ksp = "2.0.20-1.0.25"
+# Core - Updated to be compatible with Gradle 9.6.1 (which uses Kotlin 2.3.x internally)
+kotlin = "2.1.20"
+kotlinMetadata = "2.1.0"
+ksp = "2.1.20-2.0.2"
 kotlinx-coroutines = "1.8.1"
 kotlinx-serialization = "1.7.2"
 kotlinx-datetime = "0.6.0"
@@ -12,7 +12,7 @@ sqlDelight = "2.1.0"
 room = "2.6.1"
 media3 = "1.6.0"
 compose = "1.6.1"
-compose-compiler = "2.0.20"
+compose-compiler = "2.1.20"
 accompanist = "0.32.0"
 coil = "2.7.0"
 hilt = "2.51.1"
