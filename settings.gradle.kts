@@ -15,6 +15,19 @@ pluginManagement {
             url = uri("https://jitpack.io")
         }
     }
+    resolutionStrategy {
+        eachPlugin {
+            if (requested.id.id.startsWith("org.jetbrains.kotlin")) {
+                useModule("org.jetbrains.kotlin:kotlin-gradle-plugin:2.0.20")
+            }
+            if (requested.id.id == "com.google.devtools.ksp") {
+                useModule("com.google.devtools.ksp:ksp:2.0.20-1.0.25")
+            }
+            if (requested.id.id == "org.jetbrains.kotlin.plugin.compose") {
+                useModule("org.jetbrains.kotlin:kotlin-compose-compiler:2.0.20")
+            }
+        }
+    }
 }
 
 dependencyResolutionManagement {
