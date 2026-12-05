@@ -2390,4 +2390,52 @@
     <string name="download_batch_open">Open</string>
     <string name="download_batch_cancel">Cancel</string>
     <string name="download_batch_dismiss">Dismiss</string>
+
+    <!-- Spotify Import & TIDAL Token -->
+    <string name="spotify_import_title">Import Spotify Playlist</string>
+    <string name="spotify_import_instruction">Paste a Spotify playlist URL to import tracks and match them to TIDAL for FLAC downloads</string>
+    <string name="spotify_import_no_token">Connect your Spotify account to import playlists</string>
+    <string name="spotify_import_matching">Matching tracks to TIDAL...</string>
+    <string name="spotify_import_isrc_match">ISRC Match</string>
+    <string name="spotify_import_fuzzy_match">Fuzzy Match</string>
+    <string name="spotify_import_no_match">No Match</string>
+
+    <string name="tidal_token_title">TIDAL Account &amp; Token Pool</string>
+    <string name="tidal_token_add_instruction">Paste a Bearer token from TIDAL (from DevTools or link.tidal.com 5-letter code login) or a full auth.json. You can add multiple tokens for automatic failover.</string>
+    <string name="tidal_token_pool_empty">No TIDAL tokens connected. Add a token to enable FLAC downloads from TIDAL and Spotify→TIDAL conversion.</string>
+    <string name="tidal_token_connected">TIDAL connected - FLAC downloads enabled</string>
+    <string name="tidal_token_expiring_soon">Token expiring soon - add a backup token</string>
+    <string name="tidal_token_expired">Token expired - reconnect your account</string>
+    <string name="tidal_token_invalid">Invalid token format</string>
+    <string name="tidal_token_refresh_token_saved">Refresh token saved for auto-renewal</string>
+    <string name="tidal_token_hires_detected">Hi-Res 24-bit token detected</string>
+    <string name="tidal_token_lossless_detected">Lossless FLAC token detected</string>
+    <string name="tidal_token_failover_active">Active failover pool: %d tokens</string>
+    <string name="tidal_login_code_title">Login with 5-Letter Code</string>
+    <string name="tidal_login_code_instruction">Click the button below, open link.tidal.com in your browser, enter the code, and authorize. Your token + refresh_token will be saved automatically.</string>
+    <string name="tidal_login_primary">Connect TIDAL (FLAC 16/24-bit)</string>
+    <string name="tidal_login_hires">Connect Hi-Res 24-bit Companion</string>
+    <string name="tidal_login_reconnect_primary">Reconnect Primary Account</string>
+    <string name="tidal_login_reconnect_hires">Reconnect Hi-Res 24-bit</string>
+    <string name="tidal_code_copied">Code copied to clipboard</string>
+    <string name="tidal_open_browser">Open link.tidal.com</string>
+    <string name="tidal_waiting_authorization">Waiting for authorization... (%d:%02d)</string>
+    <string name="tidal_code_expired">Code expired before confirmation. Generate a new code.</string>
+    <string name="tidal_authorization_cancelled">Authorization cancelled or failed</string>
+    <string name="tidal_token_saved">TIDAL token saved successfully!</string>
+    <string name="tidal_hires_token_saved">Hi-Res 24-bit token saved!</string>
+    <string name="tidal_token_refresh_success">Token renewed automatically</string>
+    <string name="tidal_token_refresh_failed">Failed to renew token: %s</string>
+    <string name="tidal_pool_test">Test Failover</string>
+    <string name="tidal_pool_test_running">Testing pool...</string>
+    <string name="tidal_devtools_guide">DevTools Guide</string>
+    <string name="tidal_devtools_step1">Go to listen.tidal.com and log in</string>
+    <string name="tidal_devtools_step2">Open DevTools (F12) → Network tab</string>
+    <string name="tidal_devtools_step3">Filter by api.tidal.com and play a track</string>
+    <string name="tidal_devtools_step4">Copy Authorization: Bearer header and paste in Pool tab</string>
+    <string name="tidal_import_auth_json">Import auth.json</string>
+    <string name="tidal_import_auth_json_desc">Import auth.json from ZeroMusic v1.0 (%APPDATA%\ZeroMusic\auth.json)</string>
+    <string name="tidal_import_file">Select JSON File</string>
+    <string name="tidal_import_file_error">File does not contain a valid Bearer token or auth.json</string>
+    <string name="tidal_disconnect_all">Disconnect all sessions</string>
 </resources>
